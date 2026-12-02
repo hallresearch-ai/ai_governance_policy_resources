@@ -140,6 +140,11 @@ This repository grew out of the original [*Awesome Machine Learning Interpretabi
 
     </details>
 
+  - [Public-Sector AI Procurement](https://github.com/hallresearch-ai/ai_governance_policy_resources#public-sector-ai-procurement)
+    - [Procurement Guidance, Templates, and Purchasing Frameworks](https://github.com/hallresearch-ai/ai_governance_policy_resources#procurement-guidance-templates-and-purchasing-frameworks)
+    - [Audits, Research, and Procurement Tracking](https://github.com/hallresearch-ai/ai_governance_policy_resources#audits-research-and-procurement-tracking)
+    - [Tender Documents, Contract Terms, and Award Records](https://github.com/hallresearch-ai/ai_governance_policy_resources#tender-documents-contract-terms-and-award-records)
+
 - [Legal and Regulatory Materials](https://github.com/hallresearch-ai/ai_governance_policy_resources#legal-and-regulatory-materials)
   - [Documents in Legal Genres](https://github.com/hallresearch-ai/ai_governance_policy_resources#documents-in-legal-genres)
   - [AI Law, Policy, and Guidance Trackers](https://github.com/hallresearch-ai/ai_governance_policy_resources#ai-law-policy-and-guidance-trackers)
@@ -2143,6 +2148,74 @@ This section includes official tribal, First Nations, Indigenous, public-sector,
 * [Policy guidance on AI for children, Recommendations for building AI policies and systems that uphold child rights](https://www.unicef.org/innocenti/media/1341/file/UNICEF-Global-Insight-policy-guidance-AI-children-2.0-2021.pdf) | UNICEF
 * [Principles for the ethical use of artificial intelligence in the United Nations system](https://unsceb.org/sites/default/files/2023-03/CEB_2022_2_Add.1%20%28AI%20ethics%20principles%29.pdf) | Chief Executives Board for Coordination, 2022-10-27
 * [Terms of Reference and Modalities for the Establishment and Functioning of the Independent International Scientific Panel on Artificial Intelligence and the Global Dialogue on Artificial Intelligence Governance](https://documents.un.org/doc/undoc/ltd/n25/222/68/pdf/n2522268.pdf)
+
+### Public-Sector AI Procurement
+
+Resources on how public agencies assess suppliers, specify requirements, and oversee AI systems they acquire. The collection includes buyer guidance, model contract terms, audits, and public records from individual procurements.
+
+#### Procurement Guidance, Templates, and Purchasing Frameworks
+
+* [Buying AI: Tips and Tools for Public Procurement](https://buyingai.open-contracting.org/) | Open Contracting Partnership
+* [AI Procurement in a Box](https://www.weforum.org/publications/ai-procurement-in-a-box/project-overview/) | World Economic Forum
+* [Coherent Implementation of Government AI Investments to Support Evaluation](https://www.oecd.org/en/publications/approaches-to-measuring-the-impact-of-artificial-intelligence-in-government_ce9b3ad9-en/full-report/coherent-implementation-of-government-ai-investments-to-support-evaluation_6c422d88.html) | OECD, 2026. Chapter on using procurement and contracting to support evaluation.
+* [Legal and Procurement Guidance](https://interoperable-europe.ec.europa.eu/collection/ai-public-sector/legal-and-procurement-guidance) | European Commission, Interoperable Europe Portal
+* [Guidelines for AI Procurement](https://www.gov.uk/government/publications/guidelines-for-ai-procurement/guidelines-for-ai-procurement) | United Kingdom, Office for Artificial Intelligence, 2020
+* [PPN 017: Improving Transparency of AI Use in Procurement](https://www.gov.uk/government/publications/ppn-017-improving-transparency-of-ai-use-in-procurement/ppn-017-improving-transparency-of-ai-use-in-procurement-html) | United Kingdom, Cabinet Office, February 2025. Includes optional supplier disclosure questions.
+* [Artificial Intelligence Dynamic Purchasing System (RM6200)](https://www.gca.gov.uk/agreements/RM6200) | United Kingdom, Government Commercial Agency. Purchasing framework with buyer guidance and agreement documents.
+* [Responsibly Buying AI: How to Build Equality and Data Protection Into Your AI Commissioning and Procurement Processes](https://www.local.gov.uk/publications/responsible-buying-how-build-equality-data-protection-your-ai-commissioning) | Local Government Association and London Office of Technology and Innovation, April 2025. Guidance for councils in England.
+* [AI Procurement Information Governance Checklists](https://loti.london/resources/ai-procurement-information-governance-checklists/) | London Office of Technology and Innovation
+* [Worker Voice in Public Sector Procurement of Digital and AI Systems in Wales](https://connectedbydata.org/assets/resources/Toolkit%20Procurement.pdf#page=1) | Connected by Data. Toolkit for involving workers in procurement decisions.
+* [GovAI Coalition Templates and Resources](https://www.sanjoseca.gov/your-government/departments-offices/information-technology/artificial-intelligence-inventory/govai-coalition/templates-resources) | City of San José and GovAI Coalition. Includes vendor fact sheets and model contract terms.
+* [GenAI Disclosure and Contract Language](https://www.genai.ca.gov/choose-your-journey/procure-tool/follow-procurement-process/disclosure-contract-language/) | State of California. Supplier disclosure requirements and contract language.
+* [Buy AI](https://www.gsa.gov/artificial-intelligence/buy-ai) | U.S. General Services Administration. Federal purchasing options and acquisition guidance.
+* [OneGov IT Agreements](https://itvmo.gsa.gov/onegov/) | U.S. General Services Administration. Government-wide pricing and terms, including agreements for commercial AI services.
+* [M-26-04: Increasing Public Trust in Artificial Intelligence Through Unbiased AI Principles](https://www.whitehouse.gov/wp-content/uploads/2025/12/M-26-04-Increasing-Public-Trust-in-Artificial-Intelligence-Through-Unbiased-AI-Principles.pdf#page=3) | U.S. Office of Management and Budget, December 2025. Includes contract requirements for federal acquisitions of large language models.
+* [List of Interested Artificial Intelligence (AI) Suppliers](https://www.canada.ca/en/government/system/digital-government/digital-government-innovations/responsible-use-ai/advancing-ai/list-interested-artificial-intelligence-ai-suppliers.html) | Public Services and Procurement Canada and Treasury Board of Canada Secretariat. Includes supplier qualification criteria and commitments.
+* [Procurement and GenAI](https://www.digital.govt.nz/standards-and-guidance/technology-and-architecture/artificial-intelligence/responsible-ai-guidance-for-the-public-service-genai/genai-foundations/procurement) | New Zealand Digital Government
+* [Navigating AI in Procurement](https://www.buyingfor.vic.gov.au/navigating-ai-procurement) | Government of Victoria, Australia. Covers buying AI and managing suppliers’ use of AI during bidding and contract delivery.
+* [Guide pratique des achats d’intelligence artificielle](https://www.numerique.gouv.fr/offre-accompagnement/guide-pratique-achats-intelligence-artificielle/) | France, Direction interministérielle du numérique. Practical guide for public buyers.
+* [Inkoop van verantwoorde algoritmes](https://algoritmes.overheid.nl/nl/algoritmekader/onderwerpen/publieke-inkoop) | Netherlands, Algoritmekader. Public procurement guidance for algorithmic systems.
+* [Bozza di Linee guida per il procurement di IA nella pubblica amministrazione](https://www.agid.gov.it/sites/agid/files/2026-03/LLGG%20procurement_per%20consultazione%20pubblica.pdf#page=2) | Italy, Agenzia per l’Italia Digitale, March 2026 consultation draft
+* [Guía para la adopción ética de la inteligencia artificial en las Administraciones Públicas](https://digital.gob.es/content/dam/portal-mtdfp/avance-digital/telecomunicacion-e-infraestructuras-digitales/estadisticas-e-informes/Guia-de-IA-en-las-AAPP.pdf#page=30) | Spain, Ministry for Digital Transformation and the Civil Service, 2026. Includes guidance on public acquisition of AI systems.
+* [Government AI GENAI: Standards on Governance, Security, and Safety](https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/b033337d-dad1-4493-9316-d929597e4667/720e35f4/20261106_policies_genai_guideline_01.pdf#page=5) | Japan, Digital Agency, November 2026. Provisional English translation.
+* [Directiva de Contratación Pública N.º 44/2026 sobre proyectos de ciencia de datos e inteligencia artificial](https://www.chilecompra.cl/2026/03/chilecompra-actualiza-directiva-para-la-contratacion-de-proyectos-de-ciencia-de-datos-e-inteligencia-artificial/) | ChileCompra, March 2026. Announcement linking to the directive.
+* [Greening AI in the Public Sector: An Introductory Handbook for Procurement](https://datasociety.net/research-library/greening-ai-in-the-public-sector-an-introductory-handbook-for-procurement/) | Data & Society. Guidance on assessing environmental impacts when acquiring AI.
+
+#### Audits, Research, and Procurement Tracking
+
+* [Unpacking AI Procurement in a Box: Insights from Implementation](https://www.weforum.org/publications/unpacking-ai-procurement-in-a-box-insights-from-implementation) | World Economic Forum, May 2022
+* [Artificial Intelligence Acquisitions: Agencies Should Collect and Apply Lessons Learned to Improve Future Procurements](https://www.gao.gov/products/gao-26-107859) | U.S. Government Accountability Office, GAO-26-107859
+* [Use of Artificial Intelligence in Government](https://www.nao.org.uk/reports/use-of-artificial-intelligence-in-government/) | United Kingdom, National Audit Office, 2024
+* [An Audit of 9 Algorithms Used by the Dutch Government](https://english.rekenkamer.nl/documents/2022/05/18/an-audit-of-9-algorithms-used-by-the-dutch-government) | Netherlands Court of Audit, May 2022
+* [Internal Controls and Governance 2025: Procurement and Technology](https://www.audit.nsw.gov.au/our-work/reports/internal-controls-and-governance-2025-procurement-and-technology) | Audit Office of New South Wales. Includes findings on agency procurement and oversight of AI.
+* [AI Procurement in the Victorian Public Sector](https://www.admscentre.org.au/new-report-highlights-ai-procurement-challenges-in-the-victorian-public-sector/) | ARC Centre of Excellence for Automated Decision-Making and Society, September 2026. Report summary with a link to the full study.
+* [Buying AI: Is the Public Sector Equipped to Procure Technology in the Public Interest?](https://www.adalovelaceinstitute.org/report/buying-ai-procurement/) | Ada Lovelace Institute, September 2024
+* [Spending Wisely: Redesigning the Landscape for the Procurement of AI in Local Government](https://www.adalovelaceinstitute.org/report/spending-wisely-procurement/) | Ada Lovelace Institute, November 2024
+* [Lessons from the AI Procurement Frontline: Beyond the Contract and Buying Blind](https://www.techuk.org/resource/techuk-report-lessons-from-the-ai-procurement-frontline-beyond-the-contract-and-buying-blind-rethinking-ai-procurement-as-a-governance-function.html) | techUK. Industry report on procurement as a governance function.
+* [Procurement as Policy: Administrative Process for Machine Learning](https://escholarship.org/uc/item/90t9k477) | Deirdre K. Mulligan and Kenneth A. Bamberger, *Berkeley Technology Law Journal*, 2019
+* [Contracting for Algorithmic Accountability](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3853208) | Cary Coglianese and Erik Lampmann, *Administrative Law Review Accord*, 2021
+* [The Contractual Vacuum: AI Procurement and the Erosion of Good Administration](https://pmc.ncbi.nlm.nih.gov/articles/PMC13642710/) | Mohammed Abdulbari, *Frontiers in Artificial Intelligence*, 2026
+* [Innovators and Transformers: From Policy to Public Value: How Procurement Governs AI Adoption in US State Government](https://doi.org/10.1108/IJPDLM-02-2025-0084) | Andrea S. Patrucco, Ana Maria Dimand, and Brooke Smith, *International Journal of Physical Distribution & Logistics Management*, 2026
+* [Buying Blind: Corruption Risk and the Erosion of Oversight in Federal AI Procurement](https://scholarship.law.gwu.edu/faculty_publications/1831/) | Jessica Tillipman, *Public Contract Law Journal*, 2026
+* [UK Public Sector AI Procurement Tracker](https://www.tussell.com/insights/ai-procurement-tracker) | Tussell. Tracks UK public-sector AI contract awards and purchasing frameworks.
+
+#### Tender Documents, Contract Terms, and Award Records
+
+* [Post-Deployment Monitoring of Diagnostic Imaging Artificial Intelligence (AI) in the NHS](https://opencontracts.uk/contract/post-deployment-monitoring-of-diagnostic-imaging-artificial-intelligence-ai-in-the-nhs-07ba05) | NHS England, November 2026. Award notice for a study of national monitoring requirements, mirrored by OpenContracts.
+* [Ambient Voice Technology Supplier Registry for AI-Enabled Scribing in Health and Care](https://www.find-tender.service.gov.uk/Notice/009501-2026/PDF#page=1) | NHS England, 2026. Preliminary market engagement notice.
+* [NHS Supply Chain Call-Off Terms, Schedule 10: Technology and AI Principles](https://www.contractsfinder.service.gov.uk/Notice/Attachment/19de103b-c6ca-40af-bcf1-f0a2e716c68d#page=97) | NHS Supply Chain. Framework contract terms for digital and data-driven health technology.
+* [AI Health and Care Award, Phase 4: Referral Intelligence and Triage Automation Research Contract](https://www.contractsfinder.service.gov.uk/Notice/Attachment/02de3189-d630-4565-8388-360951c46174#page=4) | United Kingdom, Secretary of State for Health and Social Care and Deloitte MCS Limited. Published funding agreement.
+* [Generative AI for Customer Contact: Live Trials](https://d3tenders.com/contract/?ocid=ocds-b5fd17-a63908c8-9169-4742-abba-db4cd4573802) | United Kingdom, Department for Environment, Food and Rural Affairs, January 2026. Award notice mirrored by D3 Tenders.
+* [Public-Facing Multilingual Chatbots for the Digital Services Act and AI Act](https://ted.europa.eu/en/notice/73316-2026/pdf#page=1) | European Commission, Directorate-General for Communications Networks, Content and Technology, February 2026. Tender notice 73316-2026.
+* [Artificial Intelligence (AI) Contact Center Solutions](https://sam.gov/opp/d816d8fa5a9f4c7f83c7558e787cf85b/view) | U.S. General Services Administration. Request for information on voice agents, chatbots, and related tools.
+* [Intent to Sole Source to Anthropic](https://sam.gov/opp/3280f97fd5a045459cf5e0e31ea1415d/view) | U.S. Department of Health and Human Services, 2026. Notice of intent for continued enterprise access to Claude.
+* [ChatGPT Enterprise Pilot Subscription, Delivery Order 273FCC26F0025](https://www.usaspending.gov/award/CONT_AWD_273FCC26F0025_2700_47QSWA18D008F_4732) | U.S. Federal Communications Commission, 2026. Award record.
+* [Request for Proposals for AI Platforms and Services](https://it.nc.gov/news/press-releases/2026/10/28/ncdit-issues-rfp-ai-platforms-services) | North Carolina Department of Information Technology, October 2026. Official announcement of a statewide solicitation.
+* [Desarrollo Solución de Ciencia Datos, Licitación 591-20-LE22](https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?qs=qTmN0TY8uJmg1n8tJ2GeMg%3D%3D) | Chile, Fondo Nacional de Salud. Tender for an AI or data-science system to detect health care provider fraud.
+* [Sistema de agendamiento, contactabilidad digital multicanal e inteligencia artificial, Licitación 2483-161-LP26](https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?qs=1wCIwQ2fgi3ncQzGbnWdrA%3D%3D) | Chile, Municipalidad de Quilicura. Tender covering appointment scheduling and communications for municipal health services.
+* [Edital n.º 20260004: Contratação de Solução de Inteligência Artificial Generativa](https://www.ce.gov.br/etice/wp-content/uploads/sites/69/2026/02/EDITAL-20260004-ETICE_IA-CHATBOT_01.09.2026_assinado.pdf#page=21) | Brazil, Empresa de Tecnologia da Informação do Ceará, 2026. Tender for a multi-model generative AI platform and technical support.
+* [Edital do Pregão Eletrônico n.º 52/2026: Licenças Corporativas da Plataforma Claude (Anthropic)](https://portal.tce.go.gov.br/documents/20181/1566569/Edital%2BPE%2B52%2B-%2BIntelig%C3%AAncia%2BArtificial%2BGenerativa.pdf/ec3a3f71-176e-4ea1-8ff1-1fc3ad7156e0?version=1.0#page=2) | Brazil, Tribunal de Contas do Estado de Goiás, 2026. Tender for enterprise Claude subscriptions.
+* [Request for Empanelment of Partner Agencies for AI and Machine Learning Services](https://negd.gov.in/wp-content/uploads/2025/11/Tender-with-corrigendum_compressed.pdf#page=17) | India, National e-Governance Division, November 2025. Solicitation for qualifying suppliers and establishing rates for AI specialists.
 
 ---
 
